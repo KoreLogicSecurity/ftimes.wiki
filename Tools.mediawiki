@@ -1,0 +1,1 @@
+[https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes.pod ftimes] -- A forensic system baselining, searching, and evidence collection tool.
