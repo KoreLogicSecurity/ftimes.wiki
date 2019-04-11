@@ -1,4 +1,4 @@
-* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes.pod ftimes] -- A system baselining and evidence collection tool.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes.pod ftimes] -- A forensic system baselining, searching, and evidence collection tool.
 * [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-bimvl.pod ftimes-bimvl] -- Take a snapshot, compare it to a baseline, and log the changes.
 * [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-cat.pod ftimes-cat] -- Write the contents of a file or stdin to stdout.
 * [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-cmp2dbi.pod ftimes-cmp2dbi] -- Preprocess FTimes compare data for MySQL DB import.
