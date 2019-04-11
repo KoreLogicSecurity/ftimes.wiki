@@ -1,1 +1,40 @@
-[https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes.pod ftimes] -- A forensic system baselining, searching, and evidence collection tool.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes.pod ftimes] -- A system baselining and evidence collection tool.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-bimvl.pod ftimes-bimvl] -- Take a snapshot, compare it to a baseline, and log the changes.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-cat.pod ftimes-cat] -- Write the contents of a file or stdin to stdout.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-cmp2dbi.pod ftimes-cmp2dbi] -- Preprocess FTimes compare data for MySQL DB import.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-cmp2diff.pod ftimes-cmp2diff] -- Display diff-like results of an FTimes comparison.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-crv2dbi.pod ftimes-crv2dbi] -- Preprocess FTimes carve data for MySQL DB import.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-crv2raw.pod ftimes-crv2raw] -- Carve blocks of data and assemble them into raw files.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-dbm-bash.pod ftimes-dbm-bash] -- Bash one Berkeley database against another.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-dbm-dump.pod ftimes-dbm-dump] -- Enumerate a Berkeley database.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-dbm-find.pod ftimes-dbm-find] -- Find one or more keys in a Berkeley database.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-dbm-make.pod ftimes-dbm-make] -- Create or update a Berkeley database.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-dbm-reap.pod ftimes-dbm-reap] -- Extract unresolved keys from one or more files.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-dbm-weed.pod ftimes-dbm-weed] -- Delete records from a Berkeley database.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-dig2ctx.pod ftimes-dig2ctx] -- Extract context around matched dig strings.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-dig2dbi.pod ftimes-dig2dbi] -- Preprocess FTimes dig data for MySQL DB import.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-encoder.pod ftimes-encoder] -- Encode/Decodes strings/records using various algorithms.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-grabber.pod ftimes-grabber] -- Parse FTimes output, grab files, and zip them up.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-map2dbi.pod ftimes-map2dbi] -- Preprocess FTimes map data for MySQL DB import.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-map2mac.pod ftimes-map2mac] -- Create MAC/MACH timelines using FTimes map data.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-proximo.pod ftimes-proximo] -- Locate a group of dig hits within a specified byte range.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-sizimus.pod ftimes-sizimus] -- Tally bytes based on the size attribute.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-sortini.pod ftimes-sortini] -- Sort dig output by hostname, name, and offset.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-srm.pod ftimes-srm] -- Selectively remove enumerated files.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-xformer.pod ftimes-xformer] -- Transform FTimes data based on user-specified input.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/ftimes-xpa.pod ftimes-xpa] -- Create a cross-platform archive.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/hashcp.pod hashcp] -- Hash and copy the contents of a file or stdin.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/hashdig-bash.pod hashdig-bash] -- Bash one HashDig database against another.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/hashdig-bind.pod hashdig-bind] -- Bind resolved hashes to filenames.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/hashdig-dump.pod hashdig-dump] -- Enumerate a HashDig database.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/hashdig-filter.pod hashdig-filter] -- Filter filenames by directory type.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/hashdig-find.pod hashdig-find] -- Find one or more hashes in a HashDig database.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/hashdig-harvest-sunsolve.pod hashdig-harvest-sunsolve] -- Harvest hashes from a directory of sunsolve output.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/hashdig-harvest.pod hashdig-harvest] -- Harvest hashes from a one or more files.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/hashdig-make.pod hashdig-make] -- Create or update a HashDig database.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/hashdig-resolve-sunsolve.pod hashdig-resolve-sunsolve] -- Resolve hashes against Sun's Solaris Fingerprint Database.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/hashdig-stat.pod hashdig-stat] -- Produce statistics on HashDig files and databases.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/hashdig-weed.pod hashdig-weed] -- Delete hashes from a HashDig database.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/hipdig.pod hipdig] -- Dig for hosts, IPs, passwords, and more...
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/tarmap.pod tarmap] -- Map the contents of a tar archive.
+* [https://github.com/KoreLogicSecurity/ftimes/blob/master/docs/3.X/tools/zipmap.pod zipmap] -- Map the contents of a ZIP archive.
